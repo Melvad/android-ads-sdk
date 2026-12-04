@@ -1,6 +1,6 @@
 # Melvad Android Ads SDK
 
-Binary distribution of Melvad Android Ads SDK **1.0.3** for Android 10 (API 29) and later.
+Binary distribution of Melvad Android Ads SDK **1.0.4** for Android 10 (API 29) and later.
 
 The repository contains the prebuilt AAR, public Maven metadata, documentation and
 licenses. SDK implementation sources and source maps are not distributed.
@@ -19,7 +19,7 @@ not the private SDK implementation.
 
 Native Open Measurement 1.6.12 is included for display and video ads. No additional OMID integration is required in the publisher app.
 
-Rewarded video supports explicit `prepareAd` / `isReady` / `show` and native once-only reward callbacks. Optional supplier-VAST SSV requires a separately configured backend; local reward is not server credit. See the integration guide for the contract and examples.
+Rewarded video, fullscreen video and, since 1.0.4, the fullscreen interstitial banner (`MelvadAdFormat.INTERSTITIAL`) support explicit `prepareAd` / `isReady` / `show`: the ad loads in advance, while impression and billing wait for `show()`. Rewarded video adds native once-only reward callbacks. Optional supplier-VAST SSV requires a separately configured backend; local reward is not server credit. See the integration guide for the contract and examples.
 
 ## Installation
 
@@ -35,7 +35,7 @@ dependencyResolutionManagement {
         google()
         mavenCentral()
         maven {
-            url = uri("https://raw.githubusercontent.com/Melvad/android-ads-sdk/1.0.3/maven")
+            url = uri("https://raw.githubusercontent.com/Melvad/android-ads-sdk/1.0.4/maven")
             content { includeGroup("com.melvad") }
         }
     }
@@ -46,7 +46,7 @@ Add the SDK to your app module's `build.gradle.kts`:
 
 ```kotlin
 dependencies {
-    implementation("com.melvad:android-sdk:1.0.3")
+    implementation("com.melvad:android-sdk:1.0.4")
 }
 ```
 
@@ -140,6 +140,7 @@ Do not load on every Compose recomposition or reuse a destroyed view.
 `onLoaded` and `onImpression` are separate events. Apply a reward only in
 `onRewardEarned`; early close, error and no-fill do not grant a reward.
 Use an Activity context and a window-sized host for fullscreen formats.
+For system Back on a shown `INTERSTITIAL`, call `close()`: it closes the banner like its close button, and `CLOSED` confirms it.
 Test your placements and app lifecycle on physical devices before publishing.
 
 ## Documentation
@@ -148,9 +149,9 @@ Test your placements and app lifecycle on physical devices before publishing.
 
 ## Downloads and verification
 
-[Release 1.0.3](https://github.com/Melvad/android-ads-sdk/releases/tag/1.0.3)
+[Release 1.0.4](https://github.com/Melvad/android-ads-sdk/releases/tag/1.0.4)
 contains the binary distribution and checksums. The Maven layout is also available
-in [maven/com/melvad/android-sdk/1.0.3](maven/com/melvad/android-sdk/1.0.3).
+in [maven/com/melvad/android-sdk/1.0.4](maven/com/melvad/android-sdk/1.0.4).
 Use the Maven dependency for normal integration: adding only a local AAR does not
 install its transitive dependencies. `SHA256SUMS` verifies the repository distribution.
 
