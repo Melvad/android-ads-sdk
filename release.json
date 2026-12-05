@@ -1,13 +1,13 @@
 {
-  "version": "1.0.5",
-  "artifact": "com.melvad:android-sdk:1.0.5",
-  "sourceRevision": "e8e51615c852789a0346f930425879c924ad279d",
+  "version": "1.0.6",
+  "artifact": "com.melvad:android-sdk:1.0.6",
+  "sourceRevision": "5967d8a1c74bd2271320b1ac5376933a3233a502",
   "minSdk": 29,
   "compileSdk": 37,
   "prebidMobileVersion": "3.4.1",
   "nativeOmidVersion": "1.6.12",
-  "aarSha256": "5b43dc98087c4f7cae2b3dbfd62175db0309508d159dcb1359c781b5ead5aa4c",
-  "pomSha256": "4583f97d3c0cd84177cfb51077eaa61789ef2e08b67a6567bacddc747538930d",
+  "aarSha256": "13fea13fd3500f0c5dd8c8b913de0388d96d9b035b773ef31504624f72d68cf6",
+  "pomSha256": "862323320c324cc6372b2e81b42d2857dd88dedfaea3f16f9eb521d419a0fd58",
   "implementationSourcesIncluded": false,
   "license": "Melvad SDK License"
 }
