@@ -1,6 +1,6 @@
 # Melvad Android Ads SDK
 
-Binary distribution of Melvad Android Ads SDK **1.0.8** for Android 10 (API 29) and later.
+Binary distribution of Melvad Android Ads SDK **1.0.9** for Android 10 (API 29) and later.
 
 The repository contains the prebuilt AAR, public Maven metadata, documentation and
 licenses. SDK implementation sources and source maps are not distributed.
@@ -35,7 +35,7 @@ dependencyResolutionManagement {
         google()
         mavenCentral()
         maven {
-            url = uri("https://raw.githubusercontent.com/Melvad/android-ads-sdk/1.0.8/maven")
+            url = uri("https://raw.githubusercontent.com/Melvad/android-ads-sdk/1.0.9/maven")
             content { includeGroup("com.melvad") }
         }
     }
@@ -46,7 +46,7 @@ Add the SDK to your app module's `build.gradle.kts`:
 
 ```kotlin
 dependencies {
-    implementation("com.melvad:android-sdk:1.0.8")
+    implementation("com.melvad:android-sdk:1.0.9")
 }
 ```
 
@@ -149,9 +149,9 @@ Test your placements and app lifecycle on physical devices before publishing.
 
 ## Downloads and verification
 
-[Release 1.0.8](https://github.com/Melvad/android-ads-sdk/releases/tag/1.0.8)
+[Release 1.0.9](https://github.com/Melvad/android-ads-sdk/releases/tag/1.0.9)
 contains the binary distribution and checksums. The Maven layout is also available
-in [maven/com/melvad/android-sdk/1.0.8](maven/com/melvad/android-sdk/1.0.8).
+in [maven/com/melvad/android-sdk/1.0.9](maven/com/melvad/android-sdk/1.0.9).
 Use the Maven dependency for normal integration: adding only a local AAR does not
 install its transitive dependencies. `SHA256SUMS` verifies the repository distribution.
 
