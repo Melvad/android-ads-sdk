@@ -1,7 +1,7 @@
 # Kotlin integration example
 
 Add [AdsActivity.kt](AdsActivity.kt) to an Android app using
-`com.melvad:android-sdk:1.0.7`, with minimum API 29. Follow the root README for
+`com.melvad:android-sdk:1.0.8`, with minimum API 29. Follow the root README for
 the Maven repository and dependency setup. Declare the Activity in your app
 manifest if you use it as a separate screen.
 
